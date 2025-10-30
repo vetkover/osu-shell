@@ -1,0 +1,11 @@
+﻿{
+  "solution": {
+    "path": "Charlotte.sln",
+    "projects": [
+      "Charlotte.Desktop\\Charlotte.Desktop.csproj",
+      "Charlotte.Game\\Charlotte.Game.csproj",
+      "Charlotte.Game.Tests\\Charlotte.Game.Tests.csproj",
+      "Charlotte.Resources\\Charlotte.Resources.csproj"
+    ]
+  }
+}

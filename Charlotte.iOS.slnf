@@ -1,0 +1,10 @@
+{
+  "solution": {
+    "path": "Charlotte.sln",
+    "projects": [
+      "Charlotte.Game\\Charlotte.Game.csproj",
+      "Charlotte.Resources\\Charlotte.Resources.csproj",
+      "Charlotte.iOS\\Charlotte.iOS.csproj"
+    ]
+  }
+}

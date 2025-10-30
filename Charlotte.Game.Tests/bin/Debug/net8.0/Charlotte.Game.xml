@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Charlotte.Game</name>
+    </assembly>
+    <members>
+        <member name="M:Charlotte.Game.Graphics.Components.DisplaySurface.TaskBarComponent.WindowFinder.GetWindowsByPid(System.Int32)">
+            <summary>
+            Получает список видимых окон по PID.
+            </summary>
+        </member>
+        <member name="M:Charlotte.Game.Graphics.Components.DisplaySurface.TaskBarComponent.WindowFinder.GetProcessIconBitmap(System.Int32)">
+            <summary>
+            Получает иконку процесса по PID в формате Bitmap.
+            </summary>
+        </member>
+        <member name="M:Charlotte.Game.Graphics.Screens.VirtualDesktop.VirtualDesktopHost.CalculateVirtualDesktopBounds">
+            <summary>
+            Вычисляет общий прямоугольник, покрывающий все дисплеи.
+            </summary>
+        </member>
+        <member name="M:Charlotte.Game.Graphics.Screens.VirtualDesktop.VirtualDesktopHost.UpdateVirtualDesktop">
+            <summary>
+            Обновляет размер и позицию окна, и создаёт визуальные контейнеры по дисплеям.
+            </summary>
+        </member>
+        <member name="M:Charlotte.Game.Graphics.Screens.VirtualDesktop.VirtualDesktopHost.OnDisplaysChanged">
+            <summary>
+            Можно вызывать при изменении мониторов.
+            </summary>
+        </member>
+    </members>
+</doc>

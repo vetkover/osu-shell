@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|c:\\users\\vetko\\desktop\\shell\\charlotte\\charlotte.game\\stores\\appicostore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|solutionrelative:charlotte.game\\stores\\appicostore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|c:\\users\\vetko\\desktop\\shell\\charlotte\\charlotte.game\\spinningbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|solutionrelative:charlotte.game\\spinningbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|c:\\users\\vetko\\desktop\\shell\\charlotte\\charlotte.game\\graphics\\components\\virtualdesktop\\virtualdesktophost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|solutionrelative:charlotte.game\\graphics\\components\\virtualdesktop\\virtualdesktophost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|c:\\users\\vetko\\desktop\\shell\\charlotte\\charlotte.game\\graphics\\components\\displaysurface\\desktop\\desktop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|solutionrelative:charlotte.game\\graphics\\components\\displaysurface\\desktop\\desktop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|c:\\users\\vetko\\desktop\\shell\\charlotte\\charlotte.game\\mainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|solutionrelative:charlotte.game\\mainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|c:\\users\\vetko\\desktop\\shell\\charlotte\\charlotte.game\\actions\\processlistaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|solutionrelative:charlotte.game\\actions\\processlistaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|c:\\users\\vetko\\desktop\\shell\\charlotte\\charlotte.game\\graphics\\components\\clock\\clock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|solutionrelative:charlotte.game\\graphics\\components\\clock\\clock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|c:\\users\\vetko\\desktop\\shell\\charlotte\\charlotte.game\\graphics\\components\\displaysurface\\desktop\\icon\\desktopicon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ADACD09-7BE3-46A1-AEAB-C41E78E8700F}|Charlotte.Game\\Charlotte.Game.csproj|solutionrelative:charlotte.game\\graphics\\components\\displaysurface\\desktop\\icon\\desktopicon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:323948898:0:{81164725-9a96-4ece-a4cb-440d8fd285e5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppIcoStore.cs",
+              "DocumentMoniker": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Stores\\AppIcoStore.cs",
+              "RelativeDocumentMoniker": "Charlotte.Game\\Stores\\AppIcoStore.cs",
+              "ToolTip": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Stores\\AppIcoStore.cs",
+              "RelativeToolTip": "Charlotte.Game\\Stores\\AppIcoStore.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:35:41.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VirtualDesktopHost.cs",
+              "DocumentMoniker": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Graphics\\Components\\VirtualDesktop\\VirtualDesktopHost.cs",
+              "RelativeDocumentMoniker": "Charlotte.Game\\Graphics\\Components\\VirtualDesktop\\VirtualDesktopHost.cs",
+              "ToolTip": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Graphics\\Components\\VirtualDesktop\\VirtualDesktopHost.cs",
+              "RelativeToolTip": "Charlotte.Game\\Graphics\\Components\\VirtualDesktop\\VirtualDesktopHost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:22:24.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Clock.cs",
+              "DocumentMoniker": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Graphics\\Components\\Clock\\Clock.cs",
+              "RelativeDocumentMoniker": "Charlotte.Game\\Graphics\\Components\\Clock\\Clock.cs",
+              "ToolTip": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Graphics\\Components\\Clock\\Clock.cs",
+              "RelativeToolTip": "Charlotte.Game\\Graphics\\Components\\Clock\\Clock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:12:05.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProcessListAction.cs",
+              "DocumentMoniker": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Actions\\ProcessListAction.cs",
+              "RelativeDocumentMoniker": "Charlotte.Game\\Actions\\ProcessListAction.cs",
+              "ToolTip": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Actions\\ProcessListAction.cs",
+              "RelativeToolTip": "Charlotte.Game\\Actions\\ProcessListAction.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:12:00.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpinningBox.cs",
+              "DocumentMoniker": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\SpinningBox.cs",
+              "RelativeDocumentMoniker": "Charlotte.Game\\SpinningBox.cs",
+              "ToolTip": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\SpinningBox.cs",
+              "RelativeToolTip": "Charlotte.Game\\SpinningBox.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAewGIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:11:50.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainScreen.cs",
+              "DocumentMoniker": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\MainScreen.cs",
+              "RelativeDocumentMoniker": "Charlotte.Game\\MainScreen.cs",
+              "ToolTip": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\MainScreen.cs",
+              "RelativeToolTip": "Charlotte.Game\\MainScreen.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:11:42.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Desktop.cs",
+              "DocumentMoniker": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Graphics\\Components\\DisplaySurface\\Desktop\\Desktop.cs",
+              "RelativeDocumentMoniker": "Charlotte.Game\\Graphics\\Components\\DisplaySurface\\Desktop\\Desktop.cs",
+              "ToolTip": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Graphics\\Components\\DisplaySurface\\Desktop\\Desktop.cs",
+              "RelativeToolTip": "Charlotte.Game\\Graphics\\Components\\DisplaySurface\\Desktop\\Desktop.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAwC8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T23:59:13.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DesktopIcon.cs",
+              "DocumentMoniker": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Graphics\\Components\\DisplaySurface\\Desktop\\Icon\\DesktopIcon.cs",
+              "RelativeDocumentMoniker": "Charlotte.Game\\Graphics\\Components\\DisplaySurface\\Desktop\\Icon\\DesktopIcon.cs",
+              "ToolTip": "C:\\Users\\VETKO\\desktop\\shell\\Charlotte\\Charlotte.Game\\Graphics\\Components\\DisplaySurface\\Desktop\\Icon\\DesktopIcon.cs",
+              "RelativeToolTip": "Charlotte.Game\\Graphics\\Components\\DisplaySurface\\Desktop\\Icon\\DesktopIcon.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAA5wIkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T00:01:30.178Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\bin\Release\net8.0\Charlotte.Resources.deps.json
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\bin\Release\net8.0\Charlotte.Resources.dll
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\bin\Release\net8.0\Charlotte.Resources.pdb
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\bin\Release\net8.0\Charlotte.Resources.xml
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\obj\Release\net8.0\Charlotte.Resources.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\obj\Release\net8.0\Charlotte.Resources.AssemblyInfoInputs.cache
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\obj\Release\net8.0\Charlotte.Resources.AssemblyInfo.cs
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\obj\Release\net8.0\Charlotte.Resources.csproj.CoreCompileInputs.cache
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\obj\Release\net8.0\Charlotte.Resources.dll
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\obj\Release\net8.0\refint\Charlotte.Resources.dll
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\obj\Release\net8.0\Charlotte.Resources.xml
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\obj\Release\net8.0\Charlotte.Resources.pdb
+C:\Users\VETKO\desktop\shell\Charlotte\Charlotte.Resources\obj\Release\net8.0\ref\Charlotte.Resources.dll
